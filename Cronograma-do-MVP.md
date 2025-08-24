@@ -1,5 +1,3 @@
-# 🚀 Cronograma do MVP do Projeto
-
 ## 🗺️ 1. Planejamento das Sprints
 
 ---
