@@ -37,18 +37,7 @@
 
 ---
 
-### Sprint 4: 💾 Desenvolvimento do Banco de Dados
-*Criação e Validação*
-
-> **🎯 Objetivo:** Ao final desta Sprint, o banco de dados deve estar criado e validado, com todos os relacionamentos estabelecidos conforme o DER.
-
-**📋 Itens do Backlog:**
-- [ ] Desenvolver os scripts de criação e migração para o banco de dados.
-- [ ] Criar a documentação inicial do banco de dados.
-
----
-
-### Sprint 5: 💻 Desenvolvimento do MVP
+### Sprint 4: 💻 Desenvolvimento do MVP
 *Codificação das Funcionalidades Principais*
 
 > **🎯 Objetivo:** Ao final desta Sprint, deve ser entregue o MVP funcional, com todas as funcionalidades definidas na documentação inicial, oferecendo uma visão clara do produto final.
@@ -76,5 +65,4 @@ Para cada Sprint será determinado um período de tempo, calculado com base na c
 | **Sprint 1** | Reconhecimento do MVP | 14/08/25 | 24/08/25 | ✅  |
 | **Sprint 2** | UI e DER | 24/08/25 | 28/08/25 | ⏳ |
 | **Sprint 3** | Estrutura do Projeto | 28/08/25 | 01/09/25 | ⏳ |
-| **Sprint 4** | Banco de Dados | 02/09/25 | 04/09/25 | ⏳ |
-| **Sprint 5** | Desenvolvimento do MVP | 04/09/25 | 25/09/25 | ⏳ |
+| **Sprint 4** | Desenvolvimento do MVP | 02/09/25 | 25/09/25 | ⏳ |
