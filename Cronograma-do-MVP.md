@@ -30,7 +30,7 @@
 ### Sprint 3: 🏗️ Estruturação do Projeto
 *Instalação de dependências e definição da arquitetura de pastas*
 
-> **🎯 Objetivo:** Inicializar os repositórios e branches de desenvolvimento, montar a arquitetura de pastas, o roteamento do sistema e instalar todas as dependências necessárias.
+> **🎯 Objetivo:** Inicializar os repositórios e branchs de desenvolvimento, montar a arquitetura de pastas, o roteamento do sistema e instalar todas as dependências necessárias.
 
 **📋 Itens do Backlog:**
 - [ ] Estruturar o projeto front-end (`React` e `Next.js`).
