@@ -14,7 +14,7 @@
 
 ---
 
-### Sprint 2: 🎨 Desenvolvimento da UI e DER
+### Sprint 2: 🎨 Desenvolvimento da UI e Banco de Dados
 *Prototipagem e Modelagem do Banco de Dados*
 
 > **🎯 Objetivo:** Ao final desta Sprint, deve ser entregue um protótipo de alta fidelidade da UI do sistema e um DER (Diagrama Entidade-Relacionamento) inicial do banco de dados.
@@ -23,6 +23,7 @@
 - [ ] Criar a idealização da interface inicial do sistema (wireframes).
 - [ ] Desenvolver e refinar o protótipo de alta fidelidade da UI.
 - [ ] Iniciar a modelagem do banco de dados (DER).
+- [ ] Iniciar scripts da criação do banco de dados.
 
 ---
 
