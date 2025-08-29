@@ -56,14 +56,3 @@
 - [ ] Criar a página para listar e cadastrar **Estoques**.
 
 ---
-
-## 🗓️ 2. Datas de Entrega
-
-Para cada Sprint será determinado um período de tempo, calculado com base na complexidade de cada atividade.
-
-| Sprint | Atividade Principal | Data de Início | Data de Entrega | Status |
-| :--- | :--- | :---: | :---: | :---: |
-| **Sprint 1** | Reconhecimento do MVP | 14/08/25 | 24/08/25 | ✅  |
-| **Sprint 2** | UI e DB| 24/08/25 | 28/08/25 | ⏳ |
-| **Sprint 3** | Estrutura do Projeto | 28/08/25 | 01/09/25 | ⏳ |
-| **Sprint 4** | Desenvolvimento do MVP | 02/09/25 | 25/09/25 | ⏳ |
